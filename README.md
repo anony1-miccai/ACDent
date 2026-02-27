@@ -123,6 +123,13 @@ Latest inference artifacts are saved to:
 - `assets/inference/latest_mandible_overlay.png`
 - `assets/inference/latest_mandible_lines.json`
 
+## Sample Outputs
+### Maxilla Overlay
+![Maxilla Overlay](assets/inference/latest_maxilla_overlay.png)
+
+### Mandible Overlay
+![Mandible Overlay](assets/inference/latest_mandible_overlay.png)
+
 ## Evaluation Metrics
 Current evaluation reports:
 - `scale_px`, `incisor_sum_px`, `left_arc_px`, `right_arc_px`
