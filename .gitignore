@@ -1,0 +1,9 @@
+.DS_Store
+*.pth
+*.ckpt
+*.pt
+__pycache__/
+.idea/
+.vscode/
+runs/
+logs/
